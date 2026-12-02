@@ -1,6 +1,6 @@
 // Fichier généré par scripts/update-data.mjs — ne pas modifier à la main.
 window.APEX_SCORES = {
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "models": {
     "claude-opus-5-5": {
       "s": {
@@ -563,12 +563,12 @@ window.APEX_SCORES = {
         "mmmu": 76.4
       },
       "refs": {
-        "hle": "https://artificialanalysis.ai/models/step-5",
+        "hle": "https://artificialanalysis.ai/models/step-5-preview",
         "gdpval": "https://www.stepfun.com/step-5-preview",
         "gpqa": "https://www.stepfun.com/step-5-preview",
-        "omni": "https://artificialanalysis.ai/models/step-5",
+        "omni": "https://artificialanalysis.ai/models/step-5-preview",
         "lcr": "https://www.stepfun.com/step-5-preview",
-        "mmmu": "https://artificialanalysis.ai/models/step-5"
+        "mmmu": "https://artificialanalysis.ai/models/step-5-preview"
       },
       "benchlmUpdated": "November 27, 2026",
       "aaii": 28.5,
