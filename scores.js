@@ -1,6 +1,6 @@
 // Fichier généré par scripts/update-data.mjs — ne pas modifier à la main.
 window.APEX_SCORES = {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "models": {
     "claude-opus-5-5": {
       "s": {
@@ -31,7 +31,7 @@ window.APEX_SCORES = {
         "lcr": "https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning",
         "mmmu": "https://artificialanalysis.ai/evaluations/mmmu-pro"
       },
-      "benchlmUpdated": "November 27, 2026",
+      "benchlmUpdated": "December 2, 2026",
       "aaii": 59.1,
       "priceIn": 4,
       "priceOut": 20,
@@ -69,7 +69,7 @@ window.APEX_SCORES = {
         "lcr": "https://artificialanalysis.ai/models/gpt-6-astra",
         "mmmu": "https://artificialanalysis.ai/evaluations/mmmu-pro"
       },
-      "benchlmUpdated": "November 27, 2026",
+      "benchlmUpdated": "December 2, 2026",
       "aaii": 56.9,
       "priceIn": 10,
       "priceOut": 50,
@@ -97,7 +97,7 @@ window.APEX_SCORES = {
         "lcr": "https://artificialanalysis.ai/models/gpt-6-1-sol",
         "mmmu": "https://artificialanalysis.ai/evaluations/mmmu-pro"
       },
-      "benchlmUpdated": "November 27, 2026",
+      "benchlmUpdated": "December 2, 2026",
       "aaii": 54.6,
       "priceIn": 2,
       "priceOut": 10,
@@ -123,22 +123,26 @@ window.APEX_SCORES = {
         "omni": "https://artificialanalysis.ai/evaluations/omniscience",
         "mmmu": "https://artificialanalysis.ai/evaluations/mmmu-pro"
       },
-      "benchlmUpdated": "November 27, 2026"
+      "benchlmUpdated": "December 2, 2026"
     },
     "gpt-6-2-sol": {
       "s": {
         "arc2": 85.8,
         "arc3": 54.9,
+        "fm13": 92.6,
+        "fm4": 95.1,
         "gpqa": 96,
         "omni": 40.4
       },
       "refs": {
         "arc2": "https://arcprize.org/results/openai-gpt-6-2-sol",
         "arc3": "https://arcprize.org/results/openai-gpt-6-2-sol",
+        "fm13": "https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v2",
+        "fm4": "https://epoch.ai/benchmarks/frontiermath-tier-4-v2?view=graph&tab=leaderboard",
         "gpqa": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol",
         "omni": "https://artificialanalysis.ai/evaluations/omniscience"
       },
-      "benchlmUpdated": "November 27, 2026"
+      "benchlmUpdated": "December 2, 2026"
     },
     "claude-fable-5-1": {
       "s": {
@@ -169,7 +173,7 @@ window.APEX_SCORES = {
         "omni": "https://artificialanalysis.ai/models/claude-fable-5-1",
         "lcr": "https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning"
       },
-      "benchlmUpdated": "November 27, 2026",
+      "benchlmUpdated": "December 2, 2026",
       "aaii": 50,
       "priceIn": 10,
       "priceOut": 50,
@@ -201,7 +205,7 @@ window.APEX_SCORES = {
         "omni": "https://artificialanalysis.ai/models/gemini-4-argon",
         "lcr": "https://artificialanalysis.ai/models/gemini-4-argon"
       },
-      "benchlmUpdated": "November 27, 2026",
+      "benchlmUpdated": "December 2, 2026",
       "aaii": 50.4,
       "priceIn": 2,
       "priceOut": 10,
@@ -231,7 +235,7 @@ window.APEX_SCORES = {
         "omni": "https://artificialanalysis.ai/evaluations/omniscience",
         "lcr": "https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning"
       },
-      "benchlmUpdated": "November 27, 2026",
+      "benchlmUpdated": "December 2, 2026",
       "aaii": 54.5,
       "priceIn": 2,
       "priceOut": 10,
@@ -271,7 +275,7 @@ window.APEX_SCORES = {
         "lcr": "https://artificialanalysis.ai/models/claude-opus-5",
         "mmmu": "https://artificialanalysis.ai/evaluations/mmmu-pro"
       },
-      "benchlmUpdated": "November 27, 2026"
+      "benchlmUpdated": "December 2, 2026"
     },
     "gpt-5-6-sol": {
       "s": {
@@ -306,7 +310,7 @@ window.APEX_SCORES = {
         "lcr": "https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning",
         "mmmu": "https://artificialanalysis.ai/evaluations/mmmu-pro"
       },
-      "benchlmUpdated": "November 27, 2026"
+      "benchlmUpdated": "December 2, 2026"
     },
     "muse-wonder": {
       "s": {
@@ -323,7 +327,7 @@ window.APEX_SCORES = {
         "omni": "https://artificialanalysis.ai/evaluations/omniscience",
         "lcr": "https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning"
       },
-      "benchlmUpdated": "November 27, 2026",
+      "benchlmUpdated": "December 2, 2026",
       "aaii": 43.6,
       "priceIn": 4,
       "priceOut": 20,
@@ -339,7 +343,7 @@ window.APEX_SCORES = {
         "fm4": 17.1,
         "fswe": 29.5,
         "tb21": 73.4,
-        "gdpval": 1717,
+        "gdpval": 1716,
         "omni": 31.2,
         "lcr": 76.7
       },
@@ -355,7 +359,7 @@ window.APEX_SCORES = {
         "omni": "https://artificialanalysis.ai/evaluations/omniscience",
         "lcr": "https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning"
       },
-      "benchlmUpdated": "November 27, 2026",
+      "benchlmUpdated": "December 2, 2026",
       "aaii": 35.5,
       "priceIn": 2,
       "priceOut": 6,
@@ -393,7 +397,7 @@ window.APEX_SCORES = {
         "lcr": "https://artificialanalysis.ai/models/gemini-3-8-flash",
         "mmmu": "https://artificialanalysis.ai/evaluations/mmmu-pro"
       },
-      "benchlmUpdated": "November 27, 2026",
+      "benchlmUpdated": "December 2, 2026",
       "aaii": 30.8,
       "priceIn": 0.75,
       "priceOut": 3.75,
@@ -423,7 +427,7 @@ window.APEX_SCORES = {
         "lcr": "https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning",
         "mmmu": "https://artificialanalysis.ai/models/kimi-k3"
       },
-      "benchlmUpdated": "November 27, 2026"
+      "benchlmUpdated": "December 2, 2026"
     },
     "mimo-v2-6-pro": {
       "s": {
@@ -440,7 +444,7 @@ window.APEX_SCORES = {
         "omni": "https://artificialanalysis.ai/evaluations/omniscience",
         "lcr": "https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning"
       },
-      "benchlmUpdated": "November 27, 2026",
+      "benchlmUpdated": "December 2, 2026",
       "aaii": 29.9,
       "priceIn": 0.435,
       "priceOut": 0.87,
@@ -460,17 +464,17 @@ window.APEX_SCORES = {
         "lcr": 79.7
       },
       "refs": {
-        "hle": "https://artificialanalysis.ai/evaluations/humanitys-last-exam",
+        "hle": "https://artificialanalysis.ai/models/glm-5-3",
         "fm13": "https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v2",
         "fm4": "https://epoch.ai/benchmarks/frontiermath-tier-4-v2?view=graph&tab=leaderboard",
         "fswe": "https://www.frontierswe.com/",
         "tb21": "https://www.vals.ai/models/zai_glm-5.3",
         "gdpval": "https://huggingface.co/zai-org/GLM-5.3",
-        "gpqa": "https://artificialanalysis.ai/evaluations/gpqa-diamond",
-        "omni": "https://artificialanalysis.ai/evaluations/omniscience",
-        "lcr": "https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning"
+        "gpqa": "https://artificialanalysis.ai/models/glm-5-3",
+        "omni": "https://artificialanalysis.ai/models/glm-5-3",
+        "lcr": "https://artificialanalysis.ai/models/glm-5-3"
       },
-      "benchlmUpdated": "November 27, 2026",
+      "benchlmUpdated": "December 2, 2026",
       "aaii": 31.7,
       "priceIn": 1.4,
       "priceOut": 4.4,
@@ -500,7 +504,7 @@ window.APEX_SCORES = {
         "omni": "https://artificialanalysis.ai/evaluations/omniscience",
         "lcr": "https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning"
       },
-      "benchlmUpdated": "November 27, 2026",
+      "benchlmUpdated": "December 2, 2026",
       "aaii": 36.5,
       "priceIn": 0.1,
       "priceOut": 0.5,
@@ -525,10 +529,10 @@ window.APEX_SCORES = {
         "tb21": "https://www.vals.ai/models/deepseek_deepseek-v4.1-flash",
         "gpqa": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
         "omni": "https://artificialanalysis.ai/models/deepseek-v4-1-flash",
-        "lcr": "https://artificialanalysis.ai/models/deepseek-v4-1-flash",
+        "lcr": "https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning",
         "mmmu": "https://artificialanalysis.ai/models/deepseek-v4-1-flash"
       },
-      "benchlmUpdated": "November 27, 2026",
+      "benchlmUpdated": "December 2, 2026",
       "aaii": 32.6,
       "priceIn": 0.3,
       "priceOut": 1.2,
@@ -548,7 +552,7 @@ window.APEX_SCORES = {
         "omni": "https://artificialanalysis.ai/evaluations/omniscience",
         "lcr": "https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning"
       },
-      "benchlmUpdated": "November 27, 2026",
+      "benchlmUpdated": "December 2, 2026",
       "aaii": 50.1,
       "open": false,
       "aaConfig": "Muse Wonder Full (max)"
@@ -570,7 +574,7 @@ window.APEX_SCORES = {
         "lcr": "https://www.stepfun.com/step-5-preview",
         "mmmu": "https://artificialanalysis.ai/models/step-5-preview"
       },
-      "benchlmUpdated": "November 27, 2026",
+      "benchlmUpdated": "December 2, 2026",
       "aaii": 28.5,
       "priceIn": 1,
       "priceOut": 2.7,
@@ -600,7 +604,7 @@ window.APEX_SCORES = {
         "omni": "https://artificialanalysis.ai/evaluations/omniscience",
         "lcr": "https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning"
       },
-      "benchlmUpdated": "November 27, 2026",
+      "benchlmUpdated": "December 2, 2026",
       "aaii": 64.6,
       "priceIn": 8,
       "priceOut": 40,
@@ -617,14 +621,14 @@ window.APEX_SCORES = {
         "gdpval": 1465
       },
       "refs": {
-        "hle": "https://artificialanalysis.ai/models/minimax-m3-1-flash",
+        "hle": "https://artificialanalysis.ai/evaluations/humanitys-last-exam",
         "osw": "https://www.minimax.io/blog/minimax-m31f",
         "omni": "https://artificialanalysis.ai/models/minimax-m3-1-flash",
         "lcr": "https://artificialanalysis.ai/models/minimax-m3-1-flash",
         "mmmu": "https://artificialanalysis.ai/models/minimax-m3-1-flash",
         "gdpval": "https://artificialanalysis.ai/evaluations/gdpval-aa"
       },
-      "benchlmUpdated": "November 27, 2026",
+      "benchlmUpdated": "December 2, 2026",
       "aaii": 29.1,
       "priceIn": 0.15,
       "priceOut": 0.6,
@@ -660,9 +664,9 @@ window.APEX_SCORES = {
         "gpqa": "https://artificialanalysis.ai/evaluations/gpqa-diamond",
         "omni": "https://artificialanalysis.ai/models/gpt-5-6-terra",
         "lcr": "https://artificialanalysis.ai/models/gpt-5-6-terra",
-        "mmmu": "https://artificialanalysis.ai/evaluations/mmmu-pro"
+        "mmmu": "https://artificialanalysis.ai/models/gpt-5-6-terra"
       },
-      "benchlmUpdated": "November 27, 2026"
+      "benchlmUpdated": "December 2, 2026"
     },
     "glm-5-3-flash": {
       "s": {
@@ -684,7 +688,7 @@ window.APEX_SCORES = {
         "gdpval": "https://z.ai/blog/glm-5.3-flash",
         "omni": "https://artificialanalysis.ai/leaderboards/models"
       },
-      "benchlmUpdated": "November 27, 2026",
+      "benchlmUpdated": "December 2, 2026",
       "aaii": 27.8,
       "priceIn": 0.15,
       "priceOut": 0.5,
@@ -705,7 +709,7 @@ window.APEX_SCORES = {
         "gdpval": "https://huggingface.co/inclusionAI/Ling-3.1-flash/blob/7b864daa2cedb1404e12bc52899def2d151a9719/README.md",
         "lcr": "https://artificialanalysis.ai/models/ling-3-1-flash"
       },
-      "benchlmUpdated": "November 27, 2026"
+      "benchlmUpdated": "December 2, 2026"
     },
     "qwen3-8-flash-next": {
       "s": {
@@ -728,7 +732,7 @@ window.APEX_SCORES = {
         "lcr": "https://artificialanalysis.ai/models/qwen3-8-flash-next",
         "mmmu": "https://artificialanalysis.ai/models/qwen3-8-flash-next"
       },
-      "benchlmUpdated": "November 27, 2026",
+      "benchlmUpdated": "December 2, 2026",
       "aaii": 28.6,
       "priceIn": 0.15,
       "priceOut": 0.47,
@@ -759,7 +763,7 @@ window.APEX_SCORES = {
         "lcr": "https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning",
         "mmmu": "https://artificialanalysis.ai/evaluations/mmmu-pro"
       },
-      "benchlmUpdated": "November 27, 2026"
+      "benchlmUpdated": "December 2, 2026"
     },
     "qwen3-8-max": {
       "s": {
@@ -785,7 +789,7 @@ window.APEX_SCORES = {
         "gpqa": "https://qwen.ai/blog?id=qwen3.8",
         "omni": "https://artificialanalysis.ai/leaderboards/models"
       },
-      "benchlmUpdated": "November 27, 2026",
+      "benchlmUpdated": "December 2, 2026",
       "aaii": 33.7,
       "priceIn": 2,
       "priceOut": 6,
@@ -811,7 +815,7 @@ window.APEX_SCORES = {
         "gdpval": "https://artificialanalysis.ai/evaluations/gdpval-aa",
         "omni": "https://artificialanalysis.ai/evaluations/omniscience"
       },
-      "benchlmUpdated": "November 27, 2026",
+      "benchlmUpdated": "December 2, 2026",
       "aaii": 60,
       "priceIn": 2,
       "priceOut": 10,
