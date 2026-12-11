@@ -74,13 +74,15 @@ async function get(url) {
 // Lignes de tableau : | [Libellé](/benchmarks/slug) | 91.5% | [Source](https://…) |
 function parseBenchLM(md) {
   const rows = [];
-  const re = /^\|\s*\[([^\]]+)\]\(\/benchmarks\/([^)]+)\)\s*\|\s*([^|]+?)\s*\|\s*(.*?)\s*\|\s*$/gm;
+  const re = /^\|[ \t]*\[([^\]\n]+)\]\(\/benchmarks\/([^)\n]+)\)[ \t]*\|[ \t]*([^|\n]+?)[ \t]*\|([^\n]*)\|[ \t]*$/gm;
   let m;
   while ((m = re.exec(md))) {
     const value = parseFloat(m[3].replace(",", "."));
     if (Number.isNaN(value)) continue;
-    const src = /\]\((https?:[^)]+)\)/.exec(m[4]);
-    rows.push({ label: m[1].trim(), slug: m[2], value, source: src ? src[1] : null });
+    const cells = m[4].split("|").map((c) => c.trim());
+    const src = /\]\((https?:[^)]+)\)/.exec(cells.at(-1));
+    const independent = cells.length === 2 && /^(Independent run\b|Run by\b|Carried from an upstream page$)/i.test(cells[0]);
+    rows.push({ label: m[1].trim(), slug: m[2], value, source: src ? src[1] : null, independent });
   }
   const updated = /Last updated:\s*(.+)/.exec(md)?.[1]?.trim() ?? null;
   return { rows, updated };
@@ -107,7 +109,7 @@ function pickScores(rows) {
 function parseAA(html) {
   const text = html.replace(/\\"/g, '"');
   const out = [];
-  const re = /\{"slug":"/g;
+  const re = /\{"(?:slug":"|id":"[^"]+","release":\{"slug":")/g;
   let m;
   while ((m = re.exec(text))) {
     let depth = 0, i = m.index;
@@ -117,7 +119,12 @@ function parseAA(html) {
     }
     try {
       const o = JSON.parse(text.slice(m.index, i + 1));
-      if (o.shortName && "intelligenceIndex" in o) out.push(o);
+      if (o.shortName && "intelligenceIndex" in o) {
+        // The current leaderboard nests benchmark scores. HLE Diamond and MLCR
+        // are different tests from ERAZ's HLE and LCR, so do not substitute them.
+        if (o.mmmuPro == null && o.scores?.["mmmu-pro"] != null) o.mmmuPro = o.scores["mmmu-pro"];
+        out.push(o);
+      }
     } catch { /* objet tronqué ou non-JSON : ignoré */ }
   }
   const seen = new Set();
@@ -201,7 +208,7 @@ async function main() {
         const md = await get(`https://benchlm.ai/md/models/${slug}.md`);
         if (!md) throw new Error("page BenchLM introuvable");
         const { rows, updated } = parseBenchLM(md);
-        const { scores, refs } = pickScores(rows);
+        const { scores, refs } = pickScores(m.independentOnly ? rows.filter((r) => r.independent) : rows);
         Object.assign(entry, { s: scores, refs, benchlmUpdated: updated });
       } catch (err) {
         failures.push(`${m.name} : ${err.message}`);
@@ -210,13 +217,13 @@ async function main() {
     const rec = matchAA(aa, m.aa ?? m.name);
     if (rec) {
       for (const [id, { field, scale }] of Object.entries(AA_FALLBACK)) {
-        if (entry.s[id] != null || m.s[id] != null || rec[field] == null) continue;
+        if (entry.s[id] != null || (!m.independentOnly && m.s[id] != null) || rec[field] == null) continue;
         entry.s[id] = Math.round(rec[field] * scale * 10) / 10;
         entry.refs[id] = AA_URL;
       }
       entry.aaii = Math.round(rec.intelligenceIndex * 10) / 10;
-      if (rec.price1mInputTokens != null) entry.priceIn = rec.price1mInputTokens;
-      if (rec.price1mOutputTokens != null) entry.priceOut = rec.price1mOutputTokens;
+      if (rec.price1mInputTokens != null && (!m.independentOnly || rec.price1mInputTokens > 0)) entry.priceIn = rec.price1mInputTokens;
+      if (rec.price1mOutputTokens != null && (!m.independentOnly || rec.price1mOutputTokens > 0)) entry.priceOut = rec.price1mOutputTokens;
       if (typeof rec.isOpenWeights === "boolean") entry.open = rec.isOpenWeights;
       entry.aaConfig = rec.shortName;
     }
