@@ -589,6 +589,20 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://eraz.ovh/en/model/ernie-5-5-flash-preview.html"/>
   </url>
   <url>
+    <loc>https://eraz.ovh/modele/muse-ember-1-1.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>daily</changefreq>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://eraz.ovh/modele/muse-ember-1-1.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eraz.ovh/en/model/muse-ember-1-1.html"/>
+  </url>
+  <url>
+    <loc>https://eraz.ovh/en/model/muse-ember-1-1.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>daily</changefreq>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://eraz.ovh/modele/muse-ember-1-1.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eraz.ovh/en/model/muse-ember-1-1.html"/>
+  </url>
+  <url>
     <loc>https://eraz.ovh/modele/qwen4-35b-a3b.html</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>daily</changefreq>
@@ -643,20 +657,6 @@
     <changefreq>daily</changefreq>
     <xhtml:link rel="alternate" hreflang="fr" href="https://eraz.ovh/modele/ling-3-2-flash.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://eraz.ovh/en/model/ling-3-2-flash.html"/>
-  </url>
-  <url>
-    <loc>https://eraz.ovh/modele/muse-ember-1-1.html</loc>
-    <lastmod>2026-12-11</lastmod>
-    <changefreq>daily</changefreq>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://eraz.ovh/modele/muse-ember-1-1.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://eraz.ovh/en/model/muse-ember-1-1.html"/>
-  </url>
-  <url>
-    <loc>https://eraz.ovh/en/model/muse-ember-1-1.html</loc>
-    <lastmod>2026-12-11</lastmod>
-    <changefreq>daily</changefreq>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://eraz.ovh/modele/muse-ember-1-1.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://eraz.ovh/en/model/muse-ember-1-1.html"/>
   </url>
   <url>
     <loc>https://eraz.ovh/modele/solar-mini-4-5.html</loc>

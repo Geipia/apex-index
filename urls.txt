@@ -82,6 +82,8 @@ https://eraz.ovh/modele/minimax-m4.html
 https://eraz.ovh/en/model/minimax-m4.html
 https://eraz.ovh/modele/ernie-5-5-flash-preview.html
 https://eraz.ovh/en/model/ernie-5-5-flash-preview.html
+https://eraz.ovh/modele/muse-ember-1-1.html
+https://eraz.ovh/en/model/muse-ember-1-1.html
 https://eraz.ovh/modele/qwen4-35b-a3b.html
 https://eraz.ovh/en/model/qwen4-35b-a3b.html
 https://eraz.ovh/modele/amazon-ergo.html
@@ -90,8 +92,6 @@ https://eraz.ovh/modele/inkling-2-mini.html
 https://eraz.ovh/en/model/inkling-2-mini.html
 https://eraz.ovh/modele/ling-3-2-flash.html
 https://eraz.ovh/en/model/ling-3-2-flash.html
-https://eraz.ovh/modele/muse-ember-1-1.html
-https://eraz.ovh/en/model/muse-ember-1-1.html
 https://eraz.ovh/modele/solar-mini-4-5.html
 https://eraz.ovh/en/model/solar-mini-4-5.html
 https://eraz.ovh/modele/nanbeige-4-3-3b.html

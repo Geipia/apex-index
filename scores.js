@@ -950,9 +950,13 @@ window.APEX_SCORES = {
     },
     "muse-ember-1-1": {
       "s": {
+        "fm13": 80,
+        "fm4": 65.9,
         "omni": 6.8
       },
       "refs": {
+        "fm13": "https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v2",
+        "fm4": "https://epoch.ai/benchmarks/frontiermath-tier-4-v2?view=graph&tab=leaderboard",
         "omni": "https://artificialanalysis.ai/evaluations/omniscience"
       },
       "benchlmUpdated": "December 11, 2026",
@@ -992,10 +996,14 @@ window.APEX_SCORES = {
     },
     "qwen4-35b-a3b": {
       "s": {
+        "fm13": 49.5,
+        "fm4": 14.6,
         "omni": 2.4,
         "mmmu": 76.3
       },
       "refs": {
+        "fm13": "https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v2",
+        "fm4": "https://epoch.ai/benchmarks/frontiermath-tier-4-v2?view=graph&tab=leaderboard",
         "omni": "https://artificialanalysis.ai/evaluations/omniscience",
         "mmmu": "https://artificialanalysis.ai/evaluations/mmmu-pro"
       },
