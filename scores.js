@@ -537,14 +537,14 @@ window.APEX_SCORES = {
         "mmmu": 80.6
       },
       "refs": {
-        "hle": "https://artificialanalysis.ai/evaluations/humanitys-last-exam",
+        "hle": "https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017",
         "fm13": "https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v2",
         "fm4": "https://epoch.ai/benchmarks/frontiermath-tier-4-v2?view=graph&tab=leaderboard",
         "gdpval": "https://artificialanalysis.ai/evaluations/gdpval-aa",
         "gpqa": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
-        "omni": "https://artificialanalysis.ai/evaluations/omniscience",
-        "lcr": "https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning",
-        "mmmu": "https://artificialanalysis.ai/evaluations/mmmu-pro"
+        "omni": "https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017",
+        "lcr": "https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017",
+        "mmmu": "https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017"
       },
       "benchlmUpdated": null,
       "aaii": 32.4,
