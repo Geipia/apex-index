@@ -1,6 +1,6 @@
 // Fichier généré par scripts/update-data.mjs — ne pas modifier à la main.
 window.APEX_SCORES = {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "models": {
     "claude-opus-5-5": {
       "s": {
@@ -771,7 +771,7 @@ window.APEX_SCORES = {
         "mmmu": 76.4
       },
       "refs": {
-        "omni": "https://artificialanalysis.ai/evaluations/omniscience",
+        "omni": "https://artificialanalysis.ai/models/mistral-large-4",
         "hle": "https://artificialanalysis.ai/evaluations/humanitys-last-exam",
         "gdpval": "https://artificialanalysis.ai/evaluations/gdpval-aa",
         "lcr": "https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning",
@@ -968,9 +968,11 @@ window.APEX_SCORES = {
     },
     "amazon-ergo": {
       "s": {
+        "arc2": 55.4,
         "omni": 19.1
       },
       "refs": {
+        "arc2": "https://arcprize.org/results/amazon-ergo-1-0",
         "omni": "https://artificialanalysis.ai/evaluations/omniscience"
       },
       "benchlmUpdated": null,
