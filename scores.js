@@ -1,6 +1,6 @@
 // Fichier généré par scripts/update-data.mjs — ne pas modifier à la main.
 window.APEX_SCORES = {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "models": {
     "claude-opus-5-5": {
       "s": {
@@ -32,7 +32,7 @@ window.APEX_SCORES = {
         "mmmu": "https://artificialanalysis.ai/evaluations/mmmu-pro"
       },
       "benchlmUpdated": null,
-      "aaii": 59.1,
+      "aaii": 55.1,
       "priceIn": 4,
       "priceOut": 20,
       "open": false,
@@ -152,7 +152,7 @@ window.APEX_SCORES = {
         "omni": "https://artificialanalysis.ai/evaluations/omniscience"
       },
       "benchlmUpdated": null,
-      "aaii": 57.3,
+      "aaii": 53.8,
       "priceIn": 2,
       "priceOut": 10,
       "open": false,
@@ -250,7 +250,7 @@ window.APEX_SCORES = {
         "lcr": "https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning"
       },
       "benchlmUpdated": null,
-      "aaii": 54.7,
+      "aaii": 52,
       "priceIn": 2,
       "priceOut": 10,
       "open": false,
@@ -342,7 +342,7 @@ window.APEX_SCORES = {
         "lcr": "https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning"
       },
       "benchlmUpdated": null,
-      "aaii": 43.7,
+      "aaii": 39.9,
       "priceIn": 4,
       "priceOut": 20,
       "open": false,
@@ -374,7 +374,7 @@ window.APEX_SCORES = {
         "lcr": "https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning"
       },
       "benchlmUpdated": null,
-      "aaii": 35.4,
+      "aaii": 34,
       "priceIn": 2,
       "priceOut": 6,
       "open": false,
@@ -459,7 +459,7 @@ window.APEX_SCORES = {
         "lcr": "https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning"
       },
       "benchlmUpdated": null,
-      "aaii": 29.9,
+      "aaii": 27.4,
       "priceIn": 0.435,
       "priceOut": 0.87,
       "open": true,
@@ -519,7 +519,7 @@ window.APEX_SCORES = {
         "lcr": "https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning"
       },
       "benchlmUpdated": null,
-      "aaii": 36.5,
+      "aaii": 34.1,
       "priceIn": 0.1,
       "priceOut": 0.5,
       "open": false,
@@ -567,7 +567,7 @@ window.APEX_SCORES = {
         "lcr": "https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning"
       },
       "benchlmUpdated": null,
-      "aaii": 49.9,
+      "aaii": 46.5,
       "open": false,
       "aaConfig": "Muse Wonder Full (max)"
     },
@@ -619,7 +619,7 @@ window.APEX_SCORES = {
         "lcr": "https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning"
       },
       "benchlmUpdated": null,
-      "aaii": 64.8,
+      "aaii": 61.6,
       "priceIn": 8,
       "priceOut": 40,
       "open": false,
@@ -703,7 +703,7 @@ window.APEX_SCORES = {
         "omni": "https://artificialanalysis.ai/leaderboards/models"
       },
       "benchlmUpdated": null,
-      "aaii": 27.7,
+      "aaii": 25.9,
       "priceIn": 0.15,
       "priceOut": 0.5,
       "open": true,
@@ -830,7 +830,7 @@ window.APEX_SCORES = {
         "omni": "https://artificialanalysis.ai/evaluations/omniscience"
       },
       "benchlmUpdated": null,
-      "aaii": 60.1,
+      "aaii": 55.1,
       "priceIn": 4,
       "priceOut": 20,
       "open": false,
@@ -850,7 +850,7 @@ window.APEX_SCORES = {
         "omni": "https://artificialanalysis.ai/evaluations/omniscience"
       },
       "benchlmUpdated": null,
-      "aaii": 61.5,
+      "aaii": 59.1,
       "priceIn": 3,
       "priceOut": 15,
       "open": false,
@@ -867,10 +867,10 @@ window.APEX_SCORES = {
         "fm13": "https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v2",
         "fm4": "https://epoch.ai/benchmarks/frontiermath-tier-4-v2?view=graph&tab=leaderboard",
         "fswe": "https://www.frontierswe.com/",
-        "omni": "https://artificialanalysis.ai/evaluations/omniscience"
+        "omni": "https://artificialanalysis.ai/models/gemini-4-hydrogen"
       },
       "benchlmUpdated": null,
-      "aaii": 54.1,
+      "aaii": 49.9,
       "priceIn": 1.5,
       "priceOut": 7.5,
       "open": false,
@@ -890,7 +890,7 @@ window.APEX_SCORES = {
         "omni": "https://artificialanalysis.ai/evaluations/omniscience"
       },
       "benchlmUpdated": null,
-      "aaii": 42.8,
+      "aaii": 39.2,
       "priceIn": 1.5,
       "priceOut": 4.5,
       "open": false,
@@ -910,7 +910,7 @@ window.APEX_SCORES = {
         "mmmu": "https://artificialanalysis.ai/evaluations/mmmu-pro"
       },
       "benchlmUpdated": null,
-      "aaii": 41.7,
+      "aaii": 37.2,
       "priceIn": 1.4,
       "priceOut": 4.4,
       "open": false,
@@ -926,7 +926,7 @@ window.APEX_SCORES = {
         "mmmu": "https://artificialanalysis.ai/evaluations/mmmu-pro"
       },
       "benchlmUpdated": null,
-      "aaii": 46.7,
+      "aaii": 42.7,
       "priceIn": 0.8,
       "priceOut": 3.1,
       "open": false,
@@ -942,7 +942,7 @@ window.APEX_SCORES = {
         "mmmu": "https://artificialanalysis.ai/models/step-5"
       },
       "benchlmUpdated": null,
-      "aaii": 40.4,
+      "aaii": 36.5,
       "priceIn": 1,
       "priceOut": 2.7,
       "open": false,
@@ -960,7 +960,7 @@ window.APEX_SCORES = {
         "omni": "https://artificialanalysis.ai/evaluations/omniscience"
       },
       "benchlmUpdated": null,
-      "aaii": 40.8,
+      "aaii": 37.1,
       "priceIn": 0.07,
       "priceOut": 0.35,
       "open": false,
@@ -976,7 +976,7 @@ window.APEX_SCORES = {
         "omni": "https://artificialanalysis.ai/evaluations/omniscience"
       },
       "benchlmUpdated": null,
-      "aaii": 38,
+      "aaii": 34.8,
       "priceIn": 1,
       "priceOut": 3,
       "open": true,
@@ -987,10 +987,10 @@ window.APEX_SCORES = {
         "omni": 8.2
       },
       "refs": {
-        "omni": "https://artificialanalysis.ai/evaluations/omniscience"
+        "omni": "https://artificialanalysis.ai/models/ling-3-2-flash"
       },
       "benchlmUpdated": null,
-      "aaii": 32.7,
+      "aaii": 29.5,
       "priceIn": 0.075,
       "priceOut": 0.22,
       "open": true,
@@ -1010,7 +1010,7 @@ window.APEX_SCORES = {
         "mmmu": "https://artificialanalysis.ai/evaluations/mmmu-pro"
       },
       "benchlmUpdated": null,
-      "aaii": 24.7,
+      "aaii": 23.9,
       "priceIn": 0.06,
       "priceOut": 0.36,
       "open": true,
@@ -1024,7 +1024,7 @@ window.APEX_SCORES = {
         "omni": "https://artificialanalysis.ai/evaluations/omniscience"
       },
       "benchlmUpdated": null,
-      "aaii": 24.5,
+      "aaii": 22.7,
       "priceIn": 0.1,
       "priceOut": 0.4,
       "open": false,
@@ -1040,7 +1040,7 @@ window.APEX_SCORES = {
         "omni": "https://artificialanalysis.ai/models/ernie-5-5-flash"
       },
       "benchlmUpdated": null,
-      "aaii": 31.3,
+      "aaii": 28.9,
       "priceIn": 0.28,
       "priceOut": 1.13,
       "open": true,
@@ -1058,31 +1058,23 @@ window.APEX_SCORES = {
         "omni": "https://artificialanalysis.ai/models/inkling-2-mini"
       },
       "benchlmUpdated": null,
-      "aaii": 20.1,
+      "aaii": 19,
       "priceIn": 0.15,
       "priceOut": 0.5,
       "open": true,
       "aaConfig": "Inkling 2 Mini"
     },
     "nanbeige-4-3-3b": {
-      "s": {
-        "omni": -2.8
-      },
-      "refs": {
-        "omni": "https://artificialanalysis.ai/leaderboards/models"
-      },
+      "s": {},
+      "refs": {},
       "benchlmUpdated": null,
       "aaii": 14.9,
       "open": true,
       "aaConfig": "Nanbeige4.3-3B"
     },
     "minicpm5-15b-a2-5b": {
-      "s": {
-        "omni": -2.3
-      },
-      "refs": {
-        "omni": "https://artificialanalysis.ai/leaderboards/models"
-      },
+      "s": {},
+      "refs": {},
       "benchlmUpdated": null,
       "aaii": 10.9,
       "open": true,
@@ -1096,7 +1088,7 @@ window.APEX_SCORES = {
         "omni": "https://artificialanalysis.ai/leaderboards/models"
       },
       "benchlmUpdated": null,
-      "aaii": 24.3,
+      "aaii": 22.3,
       "priceIn": 0.07,
       "priceOut": 0.281,
       "open": true,
@@ -1115,34 +1107,22 @@ window.APEX_SCORES = {
       "aaConfig": "Ling-3.2-air"
     },
     "midm-k-3-0-pro": {
-      "s": {
-        "omni": -6.8
-      },
-      "refs": {
-        "omni": "https://artificialanalysis.ai/leaderboards/models"
-      },
+      "s": {},
+      "refs": {},
       "aaii": 10.6,
       "open": false,
       "aaConfig": "Mi:dm K 3.0 Pro"
     },
     "joyai-vl": {
-      "s": {
-        "omni": -9.9
-      },
-      "refs": {
-        "omni": "https://artificialanalysis.ai/leaderboards/models"
-      },
+      "s": {},
+      "refs": {},
       "aaii": 27.9,
       "open": false,
       "aaConfig": "JoyAI-VL-Preview"
     },
     "quasar-1-2-358b": {
-      "s": {
-        "omni": -29
-      },
-      "refs": {
-        "omni": "https://artificialanalysis.ai/leaderboards/models"
-      },
+      "s": {},
+      "refs": {},
       "benchlmUpdated": null,
       "aaii": 23.1,
       "priceIn": 0.11,
