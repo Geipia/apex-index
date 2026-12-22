@@ -1,6 +1,6 @@
 // Fichier généré par scripts/update-data.mjs — ne pas modifier à la main.
 window.APEX_SCORES = {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "models": {
     "claude-opus-5-5": {
       "s": {
@@ -27,7 +27,7 @@ window.APEX_SCORES = {
         "tb21": "https://www.vals.ai/models/anthropic_claude-opus-5-5",
         "osw": "https://www-cdn.anthropic.com/fc1b44717c85dc068bc6ba5024219938094694bd/Claude%20Opus%205.5%20System%20Card.pdf",
         "gdpval": "https://www.anthropic.com/claude-opus-5-5",
-        "omni": "https://artificialanalysis.ai/evaluations/omniscience",
+        "omni": "https://artificialanalysis.ai/models/claude-opus-5-5",
         "lcr": "https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning",
         "mmmu": "https://artificialanalysis.ai/evaluations/mmmu-pro"
       },
@@ -138,7 +138,7 @@ window.APEX_SCORES = {
         "arc3": 54.9,
         "fm13": 92.6,
         "fm4": 95.1,
-        "gdpval": 1549,
+        "gdpval": 1552,
         "gpqa": 96,
         "omni": 40.4
       },
@@ -246,8 +246,8 @@ window.APEX_SCORES = {
         "fswe": "https://www.frontierswe.com/",
         "tb21": "https://www.vals.ai/models/anthropic_claude-sonnet-5-5",
         "gdpval": "https://www.anthropic.com/claude-sonnet-5-5",
-        "omni": "https://artificialanalysis.ai/evaluations/omniscience",
-        "lcr": "https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning"
+        "omni": "https://artificialanalysis.ai/models/claude-sonnet-5-5",
+        "lcr": "https://artificialanalysis.ai/models/claude-sonnet-5-5"
       },
       "benchlmUpdated": null,
       "aaii": 52,
@@ -991,8 +991,8 @@ window.APEX_SCORES = {
       },
       "benchlmUpdated": null,
       "aaii": 29.5,
-      "priceIn": 0.075,
-      "priceOut": 0.22,
+      "priceIn": 0.3,
+      "priceOut": 0.9,
       "open": true,
       "aaConfig": "Ling 3.2 Flash"
     },
