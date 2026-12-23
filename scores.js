@@ -1,6 +1,6 @@
 // Fichier généré par scripts/update-data.mjs — ne pas modifier à la main.
 window.APEX_SCORES = {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "models": {
     "claude-opus-5-5": {
       "s": {
@@ -168,7 +168,7 @@ window.APEX_SCORES = {
         "fswe": 56.3,
         "tb21": 85,
         "osw": 41.7,
-        "gdpval": 1768,
+        "gdpval": 1774,
         "gpqa": 93.7,
         "omni": 46.3,
         "lcr": 85.3
@@ -357,7 +357,7 @@ window.APEX_SCORES = {
         "fm4": 17.1,
         "fswe": 29.5,
         "tb21": 73.4,
-        "gdpval": 1719,
+        "gdpval": 1722,
         "omni": 31.2,
         "lcr": 76.7
       },
@@ -880,7 +880,7 @@ window.APEX_SCORES = {
       "s": {
         "fm13": 78.6,
         "fm4": 53.7,
-        "gdpval": 1809,
+        "gdpval": 1815,
         "omni": 27.7
       },
       "refs": {
@@ -1032,7 +1032,7 @@ window.APEX_SCORES = {
     },
     "ernie-5-5-flash-preview": {
       "s": {
-        "gdpval": 1692,
+        "gdpval": 1700,
         "omni": 5.8
       },
       "refs": {
