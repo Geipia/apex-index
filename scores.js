@@ -1,6 +1,6 @@
 // Fichier généré par scripts/update-data.mjs — ne pas modifier à la main.
 window.APEX_SCORES = {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "models": {
     "claude-opus-5-5": {
       "s": {
@@ -342,7 +342,7 @@ window.APEX_SCORES = {
         "lcr": "https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning"
       },
       "benchlmUpdated": null,
-      "aaii": 39.9,
+      "aaii": 40.3,
       "priceIn": 4,
       "priceOut": 20,
       "open": false,
@@ -374,7 +374,7 @@ window.APEX_SCORES = {
         "lcr": "https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning"
       },
       "benchlmUpdated": null,
-      "aaii": 34,
+      "aaii": 34.4,
       "priceIn": 2,
       "priceOut": 6,
       "open": false,
@@ -459,7 +459,7 @@ window.APEX_SCORES = {
         "lcr": "https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning"
       },
       "benchlmUpdated": null,
-      "aaii": 27.4,
+      "aaii": 27.5,
       "priceIn": 0.435,
       "priceOut": 0.87,
       "open": true,
@@ -519,7 +519,7 @@ window.APEX_SCORES = {
         "lcr": "https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning"
       },
       "benchlmUpdated": null,
-      "aaii": 34.1,
+      "aaii": 34.2,
       "priceIn": 0.1,
       "priceOut": 0.5,
       "open": false,
@@ -619,7 +619,7 @@ window.APEX_SCORES = {
         "lcr": "https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning"
       },
       "benchlmUpdated": null,
-      "aaii": 61.6,
+      "aaii": 61.9,
       "priceIn": 8,
       "priceOut": 40,
       "open": false,
@@ -830,7 +830,7 @@ window.APEX_SCORES = {
         "omni": "https://artificialanalysis.ai/evaluations/omniscience"
       },
       "benchlmUpdated": null,
-      "aaii": 55.1,
+      "aaii": 55.3,
       "priceIn": 4,
       "priceOut": 20,
       "open": false,
@@ -850,7 +850,7 @@ window.APEX_SCORES = {
         "omni": "https://artificialanalysis.ai/evaluations/omniscience"
       },
       "benchlmUpdated": null,
-      "aaii": 59.1,
+      "aaii": 59.4,
       "priceIn": 3,
       "priceOut": 15,
       "open": false,
@@ -870,7 +870,7 @@ window.APEX_SCORES = {
         "omni": "https://artificialanalysis.ai/models/gemini-4-hydrogen"
       },
       "benchlmUpdated": null,
-      "aaii": 49.9,
+      "aaii": 50.9,
       "priceIn": 1.5,
       "priceOut": 7.5,
       "open": false,
@@ -890,7 +890,7 @@ window.APEX_SCORES = {
         "omni": "https://artificialanalysis.ai/evaluations/omniscience"
       },
       "benchlmUpdated": null,
-      "aaii": 39.2,
+      "aaii": 39.4,
       "priceIn": 1.5,
       "priceOut": 4.5,
       "open": false,
@@ -913,7 +913,7 @@ window.APEX_SCORES = {
       "aaii": 37.2,
       "priceIn": 1.4,
       "priceOut": 4.4,
-      "open": false,
+      "open": true,
       "aaConfig": "GLM-5.4 (max)"
     },
     "minimax-m4": {
@@ -926,7 +926,7 @@ window.APEX_SCORES = {
         "mmmu": "https://artificialanalysis.ai/evaluations/mmmu-pro"
       },
       "benchlmUpdated": null,
-      "aaii": 42.7,
+      "aaii": 43.4,
       "priceIn": 0.8,
       "priceOut": 3.1,
       "open": false,
@@ -942,7 +942,7 @@ window.APEX_SCORES = {
         "mmmu": "https://artificialanalysis.ai/models/step-5"
       },
       "benchlmUpdated": null,
-      "aaii": 36.5,
+      "aaii": 36.6,
       "priceIn": 1,
       "priceOut": 2.7,
       "open": false,
@@ -960,7 +960,7 @@ window.APEX_SCORES = {
         "omni": "https://artificialanalysis.ai/evaluations/omniscience"
       },
       "benchlmUpdated": null,
-      "aaii": 37.1,
+      "aaii": 37.4,
       "priceIn": 0.07,
       "priceOut": 0.35,
       "open": false,
@@ -976,7 +976,7 @@ window.APEX_SCORES = {
         "omni": "https://artificialanalysis.ai/evaluations/omniscience"
       },
       "benchlmUpdated": null,
-      "aaii": 34.8,
+      "aaii": 35.1,
       "priceIn": 1,
       "priceOut": 3,
       "open": true,
@@ -1010,7 +1010,7 @@ window.APEX_SCORES = {
         "mmmu": "https://artificialanalysis.ai/evaluations/mmmu-pro"
       },
       "benchlmUpdated": null,
-      "aaii": 23.9,
+      "aaii": 24,
       "priceIn": 0.06,
       "priceOut": 0.36,
       "open": true,
@@ -1024,7 +1024,7 @@ window.APEX_SCORES = {
         "omni": "https://artificialanalysis.ai/evaluations/omniscience"
       },
       "benchlmUpdated": null,
-      "aaii": 22.7,
+      "aaii": 22.8,
       "priceIn": 0.1,
       "priceOut": 0.4,
       "open": false,
