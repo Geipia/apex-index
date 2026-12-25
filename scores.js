@@ -1,6 +1,6 @@
 // Fichier généré par scripts/update-data.mjs — ne pas modifier à la main.
 window.APEX_SCORES = {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "models": {
     "claude-opus-5-5": {
       "s": {
