@@ -1,6 +1,6 @@
 // Fichier généré par scripts/update-data.mjs — ne pas modifier à la main.
 window.APEX_SCORES = {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "models": {
     "claude-opus-5-5": {
       "s": {
@@ -1129,6 +1129,200 @@ window.APEX_SCORES = {
       "priceOut": 0.33,
       "open": false,
       "aaConfig": "Quasar 1.2 358B (max)"
+    },
+    "gpt-6-3-astra": {
+      "s": {
+        "arc2": 95.8,
+        "arc3": 83,
+        "fm13": 94.4,
+        "fm4": 100,
+        "omni": 43.2,
+        "mmmu": 88.5
+      },
+      "refs": {
+        "arc2": "https://arcprize.org/results/openai-gpt-6-3-astra",
+        "arc3": "https://arcprize.org/results/openai-gpt-6-3-astra",
+        "fm13": "https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v2",
+        "fm4": "https://epoch.ai/benchmarks/frontiermath-tier-4-v2?view=graph&tab=leaderboard",
+        "omni": "https://artificialanalysis.ai/evaluations/omniscience",
+        "mmmu": "https://artificialanalysis.ai/evaluations/mmmu-pro"
+      },
+      "benchlmUpdated": null,
+      "aaii": 61.5,
+      "priceIn": 8,
+      "priceOut": 40,
+      "open": false,
+      "aaConfig": "GPT-6.3 Astra (max)"
+    },
+    "gemini-helium": {
+      "s": {
+        "fm13": 88.8,
+        "fm4": 87.8,
+        "fswe": 55.2,
+        "omni": 48
+      },
+      "refs": {
+        "fm13": "https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v2",
+        "fm4": "https://epoch.ai/benchmarks/frontiermath-tier-4-v2?view=graph&tab=leaderboard",
+        "fswe": "https://www.frontierswe.com/",
+        "omni": "https://artificialanalysis.ai/evaluations/omniscience"
+      },
+      "benchlmUpdated": null,
+      "aaii": 55.3,
+      "priceIn": 1.5,
+      "priceOut": 7.5,
+      "open": false,
+      "aaConfig": "Gemini Helium (xhigh)"
+    },
+    "claude-opus-5-6": {
+      "s": {
+        "gdpval": 1769,
+        "omni": 68.8
+      },
+      "refs": {
+        "gdpval": "https://artificialanalysis.ai/evaluations/gdpval-aa",
+        "omni": "https://artificialanalysis.ai/evaluations/omniscience"
+      },
+      "benchlmUpdated": null,
+      "aaii": 65.2,
+      "priceIn": 4,
+      "priceOut": 20,
+      "open": false,
+      "aaConfig": "Claude Opus 5.6 (max)"
+    },
+    "claude-sonnet-5-6": {
+      "s": {
+        "gdpval": 1804,
+        "omni": 61.8
+      },
+      "refs": {
+        "gdpval": "https://artificialanalysis.ai/evaluations/gdpval-aa",
+        "omni": "https://artificialanalysis.ai/evaluations/omniscience"
+      },
+      "benchlmUpdated": null,
+      "aaii": 59.3,
+      "priceIn": 2,
+      "priceOut": 10,
+      "open": false,
+      "aaConfig": "Claude Sonnet 5.6 (max)"
+    },
+    "kimi-k3-2-flash": {
+      "s": {
+        "omni": 16,
+        "mmmu": 82.8
+      },
+      "refs": {
+        "omni": "https://artificialanalysis.ai/models/kimi-k3-2-flash",
+        "mmmu": "https://artificialanalysis.ai/evaluations/mmmu-pro"
+      },
+      "benchlmUpdated": null,
+      "aaii": 43.7,
+      "priceIn": 0.3,
+      "priceOut": 1.2,
+      "open": false,
+      "aaConfig": "Kimi K3.2 Flash (Max)"
+    },
+    "ling-3-3-flash": {
+      "s": {
+        "omni": 20.3
+      },
+      "refs": {
+        "omni": "https://artificialanalysis.ai/leaderboards/models"
+      },
+      "benchlmUpdated": null,
+      "aaii": 41.1,
+      "open": true,
+      "aaConfig": "Ling 3.3 Flash"
+    },
+    "subq-savant-1-5": {
+      "s": {
+        "omni": 1.4
+      },
+      "refs": {
+        "omni": "https://artificialanalysis.ai/leaderboards/models"
+      },
+      "aaii": 37.5,
+      "priceIn": 0.1,
+      "priceOut": 0.5,
+      "open": false,
+      "aaConfig": "SubQ Savant 1.5"
+    },
+    "muse-glimmer-1-5-30b": {
+      "s": {
+        "fm13": 74.7,
+        "fm4": 48.8,
+        "omni": -5.9,
+        "mmmu": 80.3
+      },
+      "refs": {
+        "fm13": "https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v2",
+        "fm4": "https://epoch.ai/benchmarks/frontiermath-tier-4-v2?view=graph&tab=leaderboard",
+        "omni": "https://artificialanalysis.ai/evaluations/omniscience",
+        "mmmu": "https://artificialanalysis.ai/evaluations/mmmu-pro"
+      },
+      "benchlmUpdated": null,
+      "aaii": 31,
+      "priceIn": 0.3,
+      "priceOut": 1.2,
+      "open": true,
+      "aaConfig": "Muse Glimmer 1.5 (xhigh)"
+    },
+    "mistral-5-flash": {
+      "s": {
+        "omni": 8.2,
+        "mmmu": 81.7
+      },
+      "refs": {
+        "omni": "https://artificialanalysis.ai/evaluations/omniscience",
+        "mmmu": "https://artificialanalysis.ai/evaluations/mmmu-pro"
+      },
+      "benchlmUpdated": null,
+      "aaii": 36.7,
+      "priceIn": 0.21,
+      "priceOut": 0.6,
+      "open": true,
+      "aaConfig": "Mistral 5 Flash (max)"
+    },
+    "mistral-5-nano": {
+      "s": {
+        "omni": 5.5,
+        "mmmu": 78.4
+      },
+      "refs": {
+        "omni": "https://artificialanalysis.ai/models/mistral-5-0-nano",
+        "mmmu": "https://artificialanalysis.ai/models/mistral-5-0-nano"
+      },
+      "benchlmUpdated": null,
+      "aaii": 33.5,
+      "priceIn": 0.105,
+      "priceOut": 0.3,
+      "open": true,
+      "aaConfig": "Mistral 5 Nano (max)"
+    },
+    "deepseek-v4-1-flash-1214": {
+      "s": {
+        "omni": -0.5
+      },
+      "refs": {
+        "omni": "https://artificialanalysis.ai/evaluations/omniscience"
+      },
+      "benchlmUpdated": null,
+      "aaii": 39.6,
+      "priceIn": 0.3,
+      "priceOut": 1.2,
+      "open": true,
+      "aaConfig": "DeepSeek V4.1 Flash 1214 (max)"
+    },
+    "gpt-ada": {
+      "s": {
+        "fm13": 94.4,
+        "fm4": 100
+      },
+      "refs": {
+        "fm13": "https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v2",
+        "fm4": "https://epoch.ai/benchmarks/frontiermath-tier-4-v2?view=graph&tab=leaderboard"
+      },
+      "benchlmUpdated": null
     }
   }
 };
