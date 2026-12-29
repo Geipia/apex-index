@@ -1,6 +1,6 @@
 // Fichier généré par scripts/update-data.mjs — ne pas modifier à la main.
 window.APEX_SCORES = {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "models": {
     "claude-opus-5-5": {
       "s": {
@@ -1227,10 +1227,12 @@ window.APEX_SCORES = {
         "omni": 20.3
       },
       "refs": {
-        "omni": "https://artificialanalysis.ai/leaderboards/models"
+        "omni": "https://artificialanalysis.ai/evaluations/omniscience"
       },
       "benchlmUpdated": null,
       "aaii": 41.1,
+      "priceIn": 0.35,
+      "priceOut": 1.4,
       "open": true,
       "aaConfig": "Ling 3.3 Flash"
     },
