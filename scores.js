@@ -1,6 +1,6 @@
 // Fichier généré par scripts/update-data.mjs — ne pas modifier à la main.
 window.APEX_SCORES = {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "models": {
     "claude-opus-5-5": {
       "s": {
@@ -357,21 +357,19 @@ window.APEX_SCORES = {
         "fm4": 17.1,
         "fswe": 29.5,
         "tb21": 73.4,
-        "gdpval": 1722,
         "omni": 31.2,
         "lcr": 76.7
       },
       "refs": {
-        "hle": "https://artificialanalysis.ai/evaluations/humanitys-last-exam",
+        "hle": "https://artificialanalysis.ai/models/grok-4-7",
         "arc2": "https://arcprize.org/results/xai-grok-4-7",
         "arc3": "https://arcprize.org/results/xai-grok-4-7",
         "fm13": "https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v2",
         "fm4": "https://epoch.ai/benchmarks/frontiermath-tier-4-v2?view=graph&tab=leaderboard",
         "fswe": "https://www.frontierswe.com/",
         "tb21": "https://www.vals.ai/models/grok_grok-4.7",
-        "gdpval": "https://artificialanalysis.ai/evaluations/gdpval-aa",
-        "omni": "https://artificialanalysis.ai/evaluations/omniscience",
-        "lcr": "https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning"
+        "omni": "https://artificialanalysis.ai/models/grok-4-7",
+        "lcr": "https://artificialanalysis.ai/models/grok-4-7"
       },
       "benchlmUpdated": null,
       "aaii": 34.4,
@@ -397,7 +395,7 @@ window.APEX_SCORES = {
         "mmmu": 85.6
       },
       "refs": {
-        "hle": "https://artificialanalysis.ai/models/gemini-3-8-flash",
+        "hle": "https://artificialanalysis.ai/evaluations/humanitys-last-exam",
         "arc2": "https://arcprize.org/results/google-gemini-3-8-flash",
         "arc3": "https://arcprize.org/results/google-gemini-3-8-flash",
         "fm13": "https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v2",

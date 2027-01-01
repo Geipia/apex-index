@@ -74,10 +74,10 @@ https://eraz.ovh/modele/step-5.html
 https://eraz.ovh/en/model/step-5.html
 https://eraz.ovh/modele/minimax-m3-1-flash.html
 https://eraz.ovh/en/model/minimax-m3-1-flash.html
-https://eraz.ovh/modele/grok-4-7.html
-https://eraz.ovh/en/model/grok-4-7.html
 https://eraz.ovh/modele/claude-haiku-5-5.html
 https://eraz.ovh/en/model/claude-haiku-5-5.html
+https://eraz.ovh/modele/grok-4-7.html
+https://eraz.ovh/en/model/grok-4-7.html
 https://eraz.ovh/modele/qwen3-8-max.html
 https://eraz.ovh/en/model/qwen3-8-max.html
 https://eraz.ovh/modele/glm-5-3-flash.html
